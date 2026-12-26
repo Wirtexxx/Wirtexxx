@@ -4,7 +4,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-sheet-light.svg"><img src="assets/divider-sheet-dark.svg" alt="Character Sheet" width="100%"></picture>
 
-<img src="assets/stats.svg" alt="1108 contributions and 89 active days in the past 12 months, 8 public repos" width="100%">
+<img src="assets/stats.svg" alt="1102 contributions and 88 active days in the past 12 months, 8 public repos" width="100%">
 
 <img src="assets/languages.svg" alt="Languages by code size" width="100%">
 
